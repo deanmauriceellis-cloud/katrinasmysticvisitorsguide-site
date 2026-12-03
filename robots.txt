@@ -1,7 +1,7 @@
 # katrinasmysticvisitorsguide.com
 # Search engines and AI search assistants are welcome to crawl, index, quote and link to this site.
 # Training AI models on this site's content is not permitted.
-# KatrinasChroniclesOfSalem expressly reserves this site's content from text and data mining for AI training, under Article 4(3) of Directive (EU) 2019/790.
+# Destructive AI Gurus, LLC expressly reserves this site's content from text and data mining for AI training, under Article 4(3) of Directive (EU) 2019/790.
 
 User-agent: *
 Content-Signal: search=yes, ai-input=yes, ai-train=no

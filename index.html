@@ -99,6 +99,11 @@ main .shots a{border-bottom:0}
   .shotrow{grid-template-columns:repeat(4,1fr)}
   .shotrow.n5{grid-template-columns:repeat(3,1fr)}
 }
+/* S123: the app's pictures large, the first set above the text */
+.app .shotrow{grid-template-columns:repeat(4,1fr);gap:14px}
+.app .shots{scroll-margin-top:80px}
+.app #pics{margin:0 0 26px}
+@media(max-width:820px){.app .shotrow{grid-template-columns:repeat(2,1fr);gap:10px}}
 </style>
 </head>
 <body>
@@ -129,6 +134,20 @@ main .shots a{border-bottom:0}
       <div class="media">
         <img src="/lma/katrina-hero.jpg" alt="Katrina, the guide's cat, in Salem">
         <img src="/lma/katrina-feature.jpg" alt="Katrina, detail">
+      </div>
+      <div class="shots" id="pics">
+        <div class="mono store">On Google Play &middot; Android phone</div>
+        <div class="shotrow">
+          <a href="#shot9"><img src="/assets/store/katrina/play-01-home.webp" width="720" height="1280" alt="The home screen" loading="lazy"></a>
+          <a href="#shot10"><img src="/assets/store/katrina/play-02-oracle.webp" width="720" height="1280" alt="The Oracle, newspaper-style reports drawn from the historical record" loading="lazy"></a>
+          <a href="#shot11"><img src="/assets/store/katrina/play-03-find.webp" width="720" height="1280" alt="Find: a search for pizza" loading="lazy"></a>
+          <a href="#shot12"><img src="/assets/store/katrina/play-04-narrating.webp" width="720" height="1280" alt="A historic place, being narrated: the Witch House" loading="lazy"></a>
+          <a href="#shot13"><img src="/assets/store/katrina/play-05-collection.webp" width="720" height="1280" alt="Katrina&#x27;s Collection: the badges" loading="lazy"></a>
+          <a href="#shot14"><img src="/assets/store/katrina/play-06-map.webp" width="720" height="1280" alt="The map of Salem" loading="lazy"></a>
+          <a href="#shot15"><img src="/assets/store/katrina/play-07-directions.webp" width="720" height="1280" alt="Walking directions" loading="lazy"></a>
+          <a href="#shot16"><img src="/assets/store/katrina/play-08-1851-map.webp" width="720" height="1280" alt="The 1851 map of Salem" loading="lazy"></a>
+        </div>
+        <div class="caption mono">Screenshots from the Google Play listing, as published there. Tap one to see it larger.</div>
       </div>
       <div class="copy">
         <p class="lede">Walk the streets of Salem, from anywhere in the world.</p>
@@ -175,17 +194,6 @@ main .shots a{border-bottom:0}
           <a href="#shot7"><img src="/assets/store/katrina/appstore-07-tour.webp" width="720" height="1558" alt="The map on Dr. K&#x27;s Tour, with the route" loading="lazy"></a>
           <a href="#shot8"><img src="/assets/store/katrina/appstore-08-narrating.webp" width="720" height="1558" alt="Now narrating: the Old Armory" loading="lazy"></a>
         </div>
-        <div class="mono store">On Google Play &middot; Android phone</div>
-        <div class="shotrow">
-          <a href="#shot9"><img src="/assets/store/katrina/play-01-home.webp" width="720" height="1280" alt="The home screen" loading="lazy"></a>
-          <a href="#shot10"><img src="/assets/store/katrina/play-02-oracle.webp" width="720" height="1280" alt="The Oracle, newspaper-style reports drawn from the historical record" loading="lazy"></a>
-          <a href="#shot11"><img src="/assets/store/katrina/play-03-find.webp" width="720" height="1280" alt="Find: a search for pizza" loading="lazy"></a>
-          <a href="#shot12"><img src="/assets/store/katrina/play-04-narrating.webp" width="720" height="1280" alt="A historic place, being narrated: the Witch House" loading="lazy"></a>
-          <a href="#shot13"><img src="/assets/store/katrina/play-05-collection.webp" width="720" height="1280" alt="Katrina&#x27;s Collection: the badges" loading="lazy"></a>
-          <a href="#shot14"><img src="/assets/store/katrina/play-06-map.webp" width="720" height="1280" alt="The map of Salem" loading="lazy"></a>
-          <a href="#shot15"><img src="/assets/store/katrina/play-07-directions.webp" width="720" height="1280" alt="Walking directions" loading="lazy"></a>
-          <a href="#shot16"><img src="/assets/store/katrina/play-08-1851-map.webp" width="720" height="1280" alt="The 1851 map of Salem" loading="lazy"></a>
-        </div>
         <div class="caption mono">Screenshots from the two store listings, as published there. Tap one to see it larger.</div>
         <a class="lb" id="shot1" href="#shots"><img src="/assets/store/katrina/appstore-01-our-voices.webp" alt="Our Voices: who the narrators are" loading="lazy"></a>
         <a class="lb" id="shot2" href="#shots"><img src="/assets/store/katrina/appstore-02-home.webp" alt="The home screen: guided walking tours, the Salem witch trials of 1692, explore Salem on your own" loading="lazy"></a>
@@ -195,14 +203,14 @@ main .shots a{border-bottom:0}
         <a class="lb" id="shot6" href="#shots"><img src="/assets/store/katrina/appstore-06-find.webp" alt="Find: a search for Witch" loading="lazy"></a>
         <a class="lb" id="shot7" href="#shots"><img src="/assets/store/katrina/appstore-07-tour.webp" alt="The map on Dr. K&#x27;s Tour, with the route" loading="lazy"></a>
         <a class="lb" id="shot8" href="#shots"><img src="/assets/store/katrina/appstore-08-narrating.webp" alt="Now narrating: the Old Armory" loading="lazy"></a>
-        <a class="lb" id="shot9" href="#shots"><img src="/assets/store/katrina/play-01-home.webp" alt="The home screen" loading="lazy"></a>
-        <a class="lb" id="shot10" href="#shots"><img src="/assets/store/katrina/play-02-oracle.webp" alt="The Oracle, newspaper-style reports drawn from the historical record" loading="lazy"></a>
-        <a class="lb" id="shot11" href="#shots"><img src="/assets/store/katrina/play-03-find.webp" alt="Find: a search for pizza" loading="lazy"></a>
-        <a class="lb" id="shot12" href="#shots"><img src="/assets/store/katrina/play-04-narrating.webp" alt="A historic place, being narrated: the Witch House" loading="lazy"></a>
-        <a class="lb" id="shot13" href="#shots"><img src="/assets/store/katrina/play-05-collection.webp" alt="Katrina&#x27;s Collection: the badges" loading="lazy"></a>
-        <a class="lb" id="shot14" href="#shots"><img src="/assets/store/katrina/play-06-map.webp" alt="The map of Salem" loading="lazy"></a>
-        <a class="lb" id="shot15" href="#shots"><img src="/assets/store/katrina/play-07-directions.webp" alt="Walking directions" loading="lazy"></a>
-        <a class="lb" id="shot16" href="#shots"><img src="/assets/store/katrina/play-08-1851-map.webp" alt="The 1851 map of Salem" loading="lazy"></a>
+        <a class="lb" id="shot9" href="#pics"><img src="/assets/store/katrina/play-01-home.webp" alt="The home screen" loading="lazy"></a>
+        <a class="lb" id="shot10" href="#pics"><img src="/assets/store/katrina/play-02-oracle.webp" alt="The Oracle, newspaper-style reports drawn from the historical record" loading="lazy"></a>
+        <a class="lb" id="shot11" href="#pics"><img src="/assets/store/katrina/play-03-find.webp" alt="Find: a search for pizza" loading="lazy"></a>
+        <a class="lb" id="shot12" href="#pics"><img src="/assets/store/katrina/play-04-narrating.webp" alt="A historic place, being narrated: the Witch House" loading="lazy"></a>
+        <a class="lb" id="shot13" href="#pics"><img src="/assets/store/katrina/play-05-collection.webp" alt="Katrina&#x27;s Collection: the badges" loading="lazy"></a>
+        <a class="lb" id="shot14" href="#pics"><img src="/assets/store/katrina/play-06-map.webp" alt="The map of Salem" loading="lazy"></a>
+        <a class="lb" id="shot15" href="#pics"><img src="/assets/store/katrina/play-07-directions.webp" alt="Walking directions" loading="lazy"></a>
+        <a class="lb" id="shot16" href="#pics"><img src="/assets/store/katrina/play-08-1851-map.webp" alt="The 1851 map of Salem" loading="lazy"></a>
       </div>
       <div class="demo"><p class="credit">Map data © OpenStreetMap contributors, licensed under ODbL 1.0 (openstreetmap.org/copyright). Vector tile schema © OpenMapTiles (openmaptiles.org), licensed CC BY 4.0. Structure, parcel and historic-inventory data courtesy of MassGIS (Bureau of Geographic Information), Commonwealth of Massachusetts, EOTSS.</p></div>
       <div class="helpdocs">

@@ -30,81 +30,7 @@
   "description": "Katrina's Mystic Visitors Guide is a self-guided, narrated walking tour of Salem, Massachusetts, and it never needs the internet."
 }
 </script>
-<link href="/assets/fonts/fonts.css" rel="stylesheet">
-<style>
-:root{--void:#020204;--blue:#3b82f6;--blue-lit:#93c5fd;--text:#e8eaf0;--muted:#8a8a99;--line:rgba(255,255,255,.07)}
-*{margin:0;padding:0;box-sizing:border-box}
-body{background:var(--void);color:var(--text);font-family:'DM Sans',system-ui,sans-serif;font-weight:300;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-a{color:inherit;text-decoration:none}
-.shell{max-width:1180px;margin:0 auto;padding:0 44px}
-.bar{position:sticky;top:0;z-index:40;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:19px 44px;border-bottom:1px solid var(--line);background:rgba(2,2,4,.9);backdrop-filter:blur(11px)}
-.mark{display:flex;align-items:center;gap:11px}
-.mark img{width:26px;height:26px;display:block}
-.mark b{font-family:'Syne',sans-serif;font-weight:800;font-size:.82rem;line-height:1.15;display:block}
-.mark i{font-style:normal;color:var(--blue)}
-.nav{display:flex;gap:24px;font-family:'JetBrains Mono',monospace;font-size:.61rem;letter-spacing:.19em;color:var(--muted)}
-.nav a{transition:color .25s}.nav a:hover{color:var(--blue-lit)}
-.doc{padding:64px 0 22px}
-.doc h1{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(1.8rem,4.4vw,2.9rem);line-height:1.08;letter-spacing:-.02em}
-.eff{margin-top:14px;font-family:'JetBrains Mono',monospace;font-size:.74rem;letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
-.app{padding:8px 0 40px;max-width:980px}
-.app p{font-size:16.5px;line-height:1.75;color:#c2c8d6;max-width:72ch;margin:0 0 10px}
-.app h3{font-family:'Syne',sans-serif;font-weight:700;margin:22px 0 6px;font-size:18px;color:var(--text)}
-.app ul{max-width:68ch;margin:0 0 12px;padding-left:20px}
-.app li{font-size:16px;line-height:1.6;margin:0 0 6px;color:#c2c8d6}
-.app b{color:var(--text);font-weight:600}
-main a{color:var(--blue-lit);border-bottom:1px solid rgba(147,197,253,.3)}
-main a:hover{border-bottom-color:var(--blue-lit)}
-.mono{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-.sub{color:var(--muted)}
-.app p.small{color:var(--muted);font-size:14px}
-.copy .lede{font-family:'Syne','DM Sans',system-ui,sans-serif;font-weight:700;font-size:21px;margin:2px 0 8px;color:var(--text)}
-.copy p.fine{color:var(--muted);font-size:12.5px;line-height:1.5;margin-top:16px}
-.media{display:grid;grid-template-columns:1.6fr 1fr;gap:14px;margin:18px 0 16px}
-.media img,.wide img{width:100%;height:100%;object-fit:cover;border-radius:8px;border:1px solid var(--line);display:block}
-.media img{height:360px}
-.spread{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:18px 0 8px}
-.spread img{width:100%;aspect-ratio:600/877;object-fit:cover;border-radius:8px;border:1px solid var(--line);display:block;background:#07070b}
-.wide{margin:18px 0 8px}
-.wide img{aspect-ratio:21/9;object-fit:cover;background:#07070b}
-.caption{margin:6px 0 16px}
-.get{display:inline-block;margin:0 0 8px;padding:10px 16px;border:1px solid var(--blue)!important;border-radius:6px;color:var(--text)!important;font-weight:500}
-.get:hover{background:rgba(59,130,246,.10)}
-.demo{margin:24px 0 0}
-.demo video{width:100%;aspect-ratio:1600/720;object-fit:contain;display:block;background:#000;border-radius:8px;border:1px solid var(--line)}
-.demo .credit{margin:0;max-width:none;font-size:12px;line-height:1.45;color:var(--muted)}
-.helpdocs{margin-top:28px;padding-top:14px;border-top:1px solid var(--line)}
-.helpdocs p{margin:4px 0}
-footer{border-top:1px solid var(--line);padding:40px 0 60px;font-family:'JetBrains Mono',monospace;font-size:.6rem;letter-spacing:.14em;color:var(--muted);line-height:2.2}
-footer a{color:var(--blue-lit)}
-.shots{margin:28px 0 0}
-.shots .store{margin:14px 0 6px}
-.shotrow{display:grid;grid-template-columns:repeat(8,1fr);gap:10px;margin:0 0 6px}
-.shotrow.n5{grid-template-columns:repeat(5,1fr)}
-.shotrow.land{grid-template-columns:repeat(2,1fr)}
-.shotrow img{width:100%;height:auto;display:block;border-radius:8px;border:1px solid var(--line);background:#07070b}
-main .shots a{border-bottom:0}
-.lb{display:none;position:fixed;inset:0;z-index:60;background:rgba(2,2,4,.95);padding:18px;align-items:center;justify-content:center;cursor:zoom-out}
-.lb:target{display:flex}
-.lb img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;border-radius:10px;border:1px solid var(--line)}
-@media(max-width:820px){
-  .shell{padding:0 22px}
-  .bar{padding:15px 22px;gap:12px}
-  .nav{gap:15px;font-size:.56rem;letter-spacing:.14em}
-  .doc{padding:40px 0 18px}
-  .media{grid-template-columns:1fr}
-  .media img{height:auto;aspect-ratio:4/3}
-  .wide img{aspect-ratio:16/10}
-  .spread{grid-template-columns:repeat(2,1fr)}
-  .shotrow{grid-template-columns:repeat(4,1fr)}
-  .shotrow.n5{grid-template-columns:repeat(3,1fr)}
-}
-/* S123: the app's pictures large, the first set above the text */
-.app .shotrow{grid-template-columns:repeat(4,1fr);gap:14px}
-.app .shots{scroll-margin-top:80px}
-.app #pics{margin:0 0 26px}
-@media(max-width:820px){.app .shotrow{grid-template-columns:repeat(2,1fr);gap:10px}}
-</style>
+<link href="/assets/brand/katrina.css" rel="stylesheet">
 </head>
 <body>
 
@@ -118,18 +44,32 @@ main .shots a{border-bottom:0}
 </header>
 
 <main>
-<div class="doc">
-  <div class="shell">
+<section class="hero">
+  <div class="kat"><img class="face" src="/assets/brand/katrina-face.webp" width="1000" height="1000" alt=""></div>
+  <div class="hero-in">
     <h1>Katrina&rsquo;s Mystic Visitors Guide</h1>
-    <p class="eff">Self-guided Salem walking tour</p>
+    <p class="l1">A Visitors Guide to Salem with GPS Audio Narrations</p>
+    <p class="l2">Works anywhere in the world, take a simulated tour!</p>
+    <p class="l3">60 Historical Sites researched by Dr.&nbsp;K, PhD Historian</p>
+    <p class="appname">For iPhone and Android &middot; on Google Play and the App Store</p>
+    <div class="btns"><a class="get" href="https://play.google.com/store/apps/details?id=com.destructiveaigurus.katrinasmysticvisitorsguide" target="_blank" rel="noopener">Get it on Google Play &rarr;</a><a class="get" href="https://apps.apple.com/us/app/katrinas-mystic-visitors-guide/id6802834532" target="_blank" rel="noopener">Download on the App Store &rarr;</a></div>
   </div>
-</div>
+</section>
+<section class="phones">
+  <div class="shell">
+    <img src="/assets/brand/katrina-phones.webp" width="1460" height="690" alt="Four screens of the app: The Oracle, the 1851 map, Katrina&rsquo;s Collection and Find">
+    <ul class="dots">
+      <li>Historic places tell their tales as you draw near.</li>
+      <li>Tap the mic and ask: it takes you there.</li>
+      <li>Find anything, even pizza, with walking directions.</li>
+      <li>Works without a phone signal or Wi-Fi.</li>
+    </ul>
+  </div>
+</section>
 <div class="shell">
   <article class="app">
+    <h2>Self-guided Salem walking tour</h2>
     <p class="lede-extra"><b>Salem, MA audio guide &amp; walking tour. Witch trials history, narrated, offline.</b></p>
-      <p class="sub">For iPhone and Android &middot; on Google Play and the App Store</p>
-      <p><a class="get" href="https://play.google.com/store/apps/details?id=com.destructiveaigurus.katrinasmysticvisitorsguide" target="_blank" rel="noopener">Get it on Google Play &rarr;</a></p>
-      <p><a class="get" href="https://apps.apple.com/us/app/katrinas-mystic-visitors-guide/id6802834532" target="_blank" rel="noopener">Download on the App Store &rarr;</a></p>
       <p class="small">Google Play is a trademark of Google LLC. App Store is a service mark of Apple Inc., registered in the U.S. and other countries and regions. iPhone and iPad are trademarks of Apple Inc., registered in the U.S. and other countries and regions.</p>
       <div class="media">
         <img src="/lma/katrina-hero.jpg" alt="Katrina, the guide's cat, in Salem">
@@ -139,7 +79,7 @@ main .shots a{border-bottom:0}
         <div class="mono store">On Google Play &middot; Android phone</div>
         <div class="shotrow">
           <a href="#shot9"><img src="/assets/store/katrina/play-01-home.webp" width="720" height="1280" alt="The home screen" loading="lazy"></a>
-          <a href="#shot10"><img src="/assets/store/katrina/play-02-oracle.webp" width="720" height="1280" alt="The Oracle, newspaper-style reports drawn from the historical record" loading="lazy"></a>
+          <a href="#shot10"><img src="/assets/store/katrina/play-02-oracle-2026-12-07.webp" width="720" height="1280" alt="The Oracle, newspaper-style reports drawn from the historical record" loading="lazy"></a>
           <a href="#shot11"><img src="/assets/store/katrina/play-03-find.webp" width="720" height="1280" alt="Find: a search for pizza" loading="lazy"></a>
           <a href="#shot12"><img src="/assets/store/katrina/play-04-narrating.webp" width="720" height="1280" alt="A historic place, being narrated: the Witch House" loading="lazy"></a>
           <a href="#shot13"><img src="/assets/store/katrina/play-05-collection.webp" width="720" height="1280" alt="Katrina&#x27;s Collection: the badges" loading="lazy"></a>
@@ -147,7 +87,7 @@ main .shots a{border-bottom:0}
           <a href="#shot15"><img src="/assets/store/katrina/play-07-directions.webp" width="720" height="1280" alt="Walking directions" loading="lazy"></a>
           <a href="#shot16"><img src="/assets/store/katrina/play-08-1851-map.webp" width="720" height="1280" alt="The 1851 map of Salem" loading="lazy"></a>
         </div>
-        <div class="caption mono">Screenshots from the Google Play listing, as published there. Tap one to see it larger.</div>
+        <div class="caption mono">Screenshots from the Google Play listing. Tap one to see it larger.</div>
       </div>
       <div class="copy">
         <p class="lede">Walk the streets of Salem, from anywhere in the world.</p>
@@ -194,7 +134,7 @@ main .shots a{border-bottom:0}
           <a href="#shot7"><img src="/assets/store/katrina/appstore-07-tour.webp" width="720" height="1558" alt="The map on Dr. K&#x27;s Tour, with the route" loading="lazy"></a>
           <a href="#shot8"><img src="/assets/store/katrina/appstore-08-narrating.webp" width="720" height="1558" alt="Now narrating: the Old Armory" loading="lazy"></a>
         </div>
-        <div class="caption mono">Screenshots from the two store listings, as published there. Tap one to see it larger.</div>
+        <div class="caption mono">Screenshots from the two store listings. Tap one to see it larger.</div>
         <a class="lb" id="shot1" href="#shots"><img src="/assets/store/katrina/appstore-01-our-voices.webp" alt="Our Voices: who the narrators are" loading="lazy"></a>
         <a class="lb" id="shot2" href="#shots"><img src="/assets/store/katrina/appstore-02-home.webp" alt="The home screen: guided walking tours, the Salem witch trials of 1692, explore Salem on your own" loading="lazy"></a>
         <a class="lb" id="shot3" href="#shots"><img src="/assets/store/katrina/appstore-03-map.webp" alt="The map of downtown Salem" loading="lazy"></a>
@@ -204,7 +144,7 @@ main .shots a{border-bottom:0}
         <a class="lb" id="shot7" href="#shots"><img src="/assets/store/katrina/appstore-07-tour.webp" alt="The map on Dr. K&#x27;s Tour, with the route" loading="lazy"></a>
         <a class="lb" id="shot8" href="#shots"><img src="/assets/store/katrina/appstore-08-narrating.webp" alt="Now narrating: the Old Armory" loading="lazy"></a>
         <a class="lb" id="shot9" href="#pics"><img src="/assets/store/katrina/play-01-home.webp" alt="The home screen" loading="lazy"></a>
-        <a class="lb" id="shot10" href="#pics"><img src="/assets/store/katrina/play-02-oracle.webp" alt="The Oracle, newspaper-style reports drawn from the historical record" loading="lazy"></a>
+        <a class="lb" id="shot10" href="#pics"><img src="/assets/store/katrina/play-02-oracle-2026-12-07.webp" alt="The Oracle, newspaper-style reports drawn from the historical record" loading="lazy"></a>
         <a class="lb" id="shot11" href="#pics"><img src="/assets/store/katrina/play-03-find.webp" alt="Find: a search for pizza" loading="lazy"></a>
         <a class="lb" id="shot12" href="#pics"><img src="/assets/store/katrina/play-04-narrating.webp" alt="A historic place, being narrated: the Witch House" loading="lazy"></a>
         <a class="lb" id="shot13" href="#pics"><img src="/assets/store/katrina/play-05-collection.webp" alt="Katrina&#x27;s Collection: the badges" loading="lazy"></a>
